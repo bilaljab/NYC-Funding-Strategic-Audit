@@ -29,7 +29,7 @@
 - **Interactive Oversight:** Developed a dashboard featuring KPI cards for total funding, map-based geographic allocation, and funding lifecycle tracking.  
 
 ![Power BI Dashboard Overview](Visuals/dashboard_main.png)  
-*Power BI dashboard overview*
+*Power BI dashboard overview. This screenshot is from an earlier version: its "Top 5 Funded Programs" table has a Borough column that showed BRONX on every row. The column is removed in `Dashboard.pbix`.*
 
 ---
 
