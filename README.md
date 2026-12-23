@@ -49,11 +49,11 @@ Based on the data evidence and following the Pyramid Principle:
 
 ### Data
 - `City_Council_Discretionary_Funding_20260216.csv` — Original Council dataset
-- `City_Council_Discretionary_Funding_20260216_cleaned.csv` — Dataset post-Python cleaning
-- `final_transaction.csv` — Normalized fact table for SQL
+- `City_Council_Discretionary_Funding_20260216_cleanced.csv` — Dataset post-Python cleaning
+- `final_transactions.csv` — Normalized fact table for SQL
 
 ### Scripts
-- `Data-Cleaning.py` — Pandas transformation logic
+- `Data-Cleaning.ipynb` — Pandas transformation logic
 - `schema.sql` — Database & table definitions
 - `nyc_funding_EDA.sql` — Exploratory queries
 
@@ -63,7 +63,7 @@ Based on the data evidence and following the Pyramid Principle:
 
 ### Visuals
 - `dashboard_main.png` — Power BI interface screenshot
-- `star_schema.png` — Data model structure diagram
+- `data_model.png` — Data model structure diagram
 
 
 ---
