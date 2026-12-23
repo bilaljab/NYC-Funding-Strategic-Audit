@@ -3,7 +3,7 @@
 ## 🚀 Executive Impact
 - **Audit Scope:** Conducted a comprehensive strategic audit of the NYC City Council’s discretionary funding portfolio (2009–2021), analyzing **$4.99 Billion** in public spending across **97,000 transactions** and **5,142 organizations**.  
 - **End-to-End Engineering:** Engineered a robust data pipeline (**Python → MySQL → Power BI**), transforming raw financial data into a governance-ready oversight framework.  
-- **🔎 Critical Finding:** Uncovered that **87.52% ($4.09B)** of total funding was grouped under a generic "General Program" label—revealing a massive transparency blind spot that prevents granular social ROI measurement.  
+- **🔎 Critical Finding:** Found that **82% ($4.10B of $4.99B)** of total funding had no program name recorded in the source data (labeled "General Program" during cleaning)—revealing a massive transparency blind spot that prevents granular social ROI measurement.  
 - **Strategic Outcome:** Delivered data-backed governance recommendations to replace the "black box" with mandatory program-level visibility and standardized data entry protocols.  
 
 ![NYC Council Project Cover](Visuals/cover_slide.jpg)  
@@ -36,12 +36,12 @@
 ## 💡 Strategic Recommendations
 Based on the data evidence and following the Pyramid Principle:
 
-1. **Mandate Granularity:** Enforce mandatory specific program names (e.g., "Youth Literacy") to eliminate the **87.52% "General Program" gap**.  
+1. **Mandate Granularity:** Enforce mandatory specific program names (e.g., "Youth Literacy") to close the **82% program-name gap**.  
 2. **Standardize Entry:** Implement uniform naming conventions at the source system level to prevent data fragmentation.  
 3. **Periodic Audits:** Establish semi-annual data quality audits to ensure long-term accountability and fiscal transparency.  
 
-![Discovery Classification Gap](Visuals/pie_chart_gap.jpg)  
-*Pie chart showing the "General Program" gap*
+![Discovery Classification Gap](Visuals/program_name_gap.png)  
+*Share of funding with no program name recorded*
 
 ---
 
